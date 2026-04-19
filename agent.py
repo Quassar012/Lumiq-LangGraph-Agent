@@ -5,7 +5,7 @@ from langgraph.prebuilt import create_react_agent
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 
-os.environ["GEMINI_API_KEY"] = "AIzaSyDm0bGR9TJzbPFdRJpTnwb_Fb4hwcFcRUs"
+os.environ["GEMINI_API_KEY"] = "Paste your Gemini-API-key"
 print("Script started! Initializing tools...")
 
 
